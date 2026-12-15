@@ -1,0 +1,7 @@
+{
+  "name": "applyn-starter-express",
+  "private": true,
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "express": "^5.3.0" }
+}
