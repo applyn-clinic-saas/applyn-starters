@@ -12,3 +12,4 @@ Each folder is one app: it listens on `$PORT` and answers `/health`. No Dockerfi
 | `spring-boot` | Java + Spring Boot |
 | `dotnet` | C# + ASP.NET Core |
 | `php` | PHP |
+| `sample` | Notes app (Node + Postgres via `DATABASE_URL`): what *Try the sample app* deploys |
